@@ -1,0 +1,5 @@
+﻿  ConsoleApplication5.cpp
+C:\Users\hp\Desktop\ConsoleApplication5\ConsoleApplication5\ConsoleApplication5.cpp(103,44): warning C4267: 'argument' : conversion de 'size_t' en 'int', perte possible de données
+  ConsoleApplication5.vcxproj -> C:\Users\hp\Desktop\ConsoleApplication5\x64\Debug\ConsoleApplication5.exe
+  'pwsh.exe' n'est pas reconnu en tant que commande interne
+  ou externe, un programme exécutable ou un fichier de commandes.

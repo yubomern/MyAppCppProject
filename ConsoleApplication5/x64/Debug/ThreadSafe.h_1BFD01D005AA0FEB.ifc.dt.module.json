@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\ThreadSafe.obj",
+            "outputs": [
+                "x64\\Debug\\ThreadSafe.h_1BFD01D005AA0FEB.ifc.dt.module.json",
+                "x64\\Debug\\ThreadSafe.h_1BFD01D005AA0FEB.ifc.dt.d.json",
+                "x64\\Debug\\ThreadSafe.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\hp\\Desktop\\ConsoleApplication5\\ConsoleApplication5\\ThreadSafe.h",
+                    "source-path": "c:\\users\\hp\\desktop\\consoleapplication5\\consoleapplication5\\threadsafe.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
